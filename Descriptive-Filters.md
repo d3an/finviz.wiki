@@ -1,5 +1,3 @@
-# Descriptive Filters
-
 ## Exchange
 Filter: `ExchangeFilter`
 
