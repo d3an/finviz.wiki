@@ -73,3 +73,5 @@ A list of specific order types for the screener:
 - `IPODate`
 
 If no Signal type is specified in the screen, then using the `Signal` order will fail.
+
+The default Signal type is `Ticker`.
