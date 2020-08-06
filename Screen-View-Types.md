@@ -23,4 +23,5 @@ The third digit is in the range `0-2`.
    - (2) Custom Settings Tab
 
 The default view is `111`, and only returns the top 20 stocks in the screen.
+
 No other views are supported at this time (08-06-2020).
