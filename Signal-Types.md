@@ -34,3 +34,5 @@ A list of signal types for the screener:
 - `MultipleBottom`
 - `HeadAndShoulders`
 - `HeadAndShouldersInverse`
+
+The default is `AllStocks`.
