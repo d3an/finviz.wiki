@@ -1,7 +1,7 @@
 This wiki provides a simple viewing of the different inputs and values to the `RunScreen` function.
 
 The `RunScreen` function takes a `ScreenInput` struct as its primary input.
-```
+```go
 // ScreenInput represents the data passed to the screen
 type ScreenInput struct {
 	Signal        SignalType
@@ -36,12 +36,12 @@ The `Tickers` input is simply a list of ticker strings. Both lowercase and upper
 Each filter has an array of default options provided by Finviz.
 
 Initializing a filter with a default value:
-```
+```go
 industry := IndustryFilter{Gold}
 ```
 
 Initializing a filter with multiple default values:
-```
+```go
 industry := IndustryFilter{}.SetMultipleValues(Gold, Silver, Steel)
 ```
 
@@ -50,7 +50,7 @@ The custom value passed to the filter must be the same as the value passed in th
 
 
 Initializing a filter with a custom value:
-```
+```go
 industry := IndustryFilter{"virtualreality"}
 ```
 
