@@ -1,7 +1,11 @@
-Welcome to the Wiki for the Unofficial FinViz API for Golang (Go)!
+Welcome to the Wiki for the Unofficial FinViz API in Golang (Go)!
+
+This package offers a full-featured interface for the FinViz stock screener in Go and on the command line (shell).
+
+
+## Overview
 
 This wiki provides a simple viewing of the different inputs and values to the `RunScreen` function.
-
 The `RunScreen` function takes a `ScreenInput` struct as its primary input.
 ```go
 // ScreenInput represents the data passed to the screen
