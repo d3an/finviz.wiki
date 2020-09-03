@@ -4,11 +4,15 @@ The `RunScreen` function takes a `ScreenInput` struct as its primary input.
 ```go
 // ScreenInput represents the data passed to the screen
 type ScreenInput struct {
-	Signal        SignalType
-	GeneralOrder  GeneralOrderType
-	SpecificOrder SpecificOrderType
-	Tickers       []string
-	Filters       []FilterInterface
+	Signal           SignalType
+	GeneralOrder     GeneralOrderType
+	SpecificOrder    SpecificOrderType
+	Tickers          []string
+	Filters          []FilterInterface
+        View             string
+        CustomColumns    []string
+        CustomChartStyle string
+        CustomTimeFrame  string
 }
 ```
 
@@ -37,12 +41,12 @@ Each filter has an array of default options provided by Finviz.
 
 Initializing a filter with a default value:
 ```go
-industry := IndustryFilter{Gold}
+industry := IndustryFilter(Gold)
 ```
 
 Initializing a filter with multiple default values:
 ```go
-industry := IndustryFilter{}.SetMultipleValues(Gold, Silver, Steel)
+industry := IndustryFilter(Gold, Silver, Steel)
 ```
 
 If Finviz supports a filter option that is not currently available in the default list, it can still be used.
@@ -51,7 +55,7 @@ The custom value passed to the filter must be the same as the value passed in th
 
 Initializing a filter with a custom value:
 ```go
-industry := IndustryFilter{"virtualreality"}
+industry := IndustryFilter("virtualreality")
 ```
 
 Each filter, by definition, stores its own URL prefix. Examples include `exch_`, `fa_netmargin_`, and `ta_sma200_` respectively for Exchange, Net Profit Margin, and 200-Day Simple Moving Average.
