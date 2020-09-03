@@ -1,3 +1,5 @@
+Welcome to the Wiki for the Unofficial FinViz API for Golang (Go)!
+
 This wiki provides a simple viewing of the different inputs and values to the `RunScreen` function.
 
 The `RunScreen` function takes a `ScreenInput` struct as its primary input.
