@@ -2,6 +2,7 @@ Welcome to the Wiki for the Unofficial FinViz API in Golang (Go)!
 
 This package offers a full-featured interface for the FinViz stock screener in Go and on the command line (shell).
 
+***
 
 ## Overview
 
